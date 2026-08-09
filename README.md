@@ -15,7 +15,7 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=vikash1630&label=Profile%20Views&color=64ffda&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=vikash1630&label=Profile%20Views&color=3b82f6&style=for-the-badge)
 
 </div>
 
