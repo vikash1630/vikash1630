@@ -2,13 +2,13 @@
 
 # Hi 👋, I'm Vikash Mundakar
 
-### Full Stack Developer | MERN Developer | Flask Developer | EDA Analysis | Building scalable web applications with clean, efficient code
+### Full Stack Developer | MERN Developer | Flask Developer | ML Engineer | Building scalable web applications with clean, efficient code
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=64FFDA&center=true&vCenter=true&width=650&lines=Open+to+SDE/SWE+Internship+Opportunities;Full+Stack+Developer+(MERN);Flask+%2B+Python+Developer;DSA+Enthusiast+%7C+400%2B+Problems+Solved;Building+Scalable+Systems" alt="Typing SVG" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-64FFDA?style=for-the-badge&logo=safari&logoColor=0A192F)](https://pichu.site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-64FFDA?style=for-the-badge&logo=safari&logoColor=0A192F)]([https://pichu.site](https://vikashportfolio-psi.vercel.app/))
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mundakar-vikash-0a8a6435b)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikash1630)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.vikash1630@gmail.com)
